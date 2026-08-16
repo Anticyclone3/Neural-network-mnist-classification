@@ -1,4 +1,4 @@
-🖥Neural Network — MNIST Digit Classification
+🖥 Neural Network — MNIST Digit Classification
 
  Project Overview
  
